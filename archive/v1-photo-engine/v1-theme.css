@@ -1,0 +1,20 @@
+/* Archived V1 Theme Tokens ("Живой монолит · Обсидиан + Шампань-золото") */
+:root {
+  --bg: #090b0a;
+  --bg-elev: #111513;
+  --bg-deep: #060807;
+  --ink: #f6f3ec;
+  --ink-soft: #c4bfb4;
+  --ink-muted: #868278;
+  --gold: #d4b47c;
+  --gold-strong: #e3c690;
+  --emerald: #38a169;
+  --crimson: #d93b2b;
+  --frost: #cfe1f5;
+  --glass-bg: rgba(9, 12, 11, 0.74);
+  --glass-panel-bg: rgba(11, 14, 13, 0.68);
+  --glass-border: rgba(246, 243, 236, 0.14);
+  --glass-highlight: rgba(246, 243, 236, 0.16);
+  --line: rgba(246, 243, 236, 0.12);
+  --line-strong: rgba(246, 243, 236, 0.22);
+}

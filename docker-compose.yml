@@ -1,0 +1,14 @@
+services:
+  landing_pr:
+    container_name: landing_pr_web
+    build: .
+    ports:
+      - "127.0.0.1:3010:3000"
+    env_file:
+      - .env
+    restart: unless-stopped
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
